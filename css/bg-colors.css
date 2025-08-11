@@ -1,0 +1,51 @@
+/*
+  Variables for positioning for each color
+  -- property tag tells the browser that these are values and not just strings
+*/
+@property --rx { syntax: '<percentage>'; inherits: false; initial-value: 10%; }
+@property --ry { syntax: '<percentage>'; inherits: false; initial-value: 0%; }
+@property --bx { syntax: '<percentage>'; inherits: false; initial-value: 100%; }
+@property --by { syntax: '<percentage>'; inherits: false; initial-value: 10%; }
+@property --px { syntax: '<percentage>'; inherits: false; initial-value: 50%; }
+@property --py { syntax: '<percentage>'; inherits: false; initial-value: 80%; }
+
+.bg-animation {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background:
+  radial-gradient(circle at var(--rx) var(--ry), red, transparent 60%),
+  radial-gradient(circle at var(--bx) var(--by), blue, transparent 60%),
+  radial-gradient(circle at var(--px) var(--py), purple, transparent 100%);
+  background-blend-mode: saturation;
+
+  /* Independent random animations for the colors */
+  animation:
+    moveRed 12s ease-in-out infinite alternate,
+    moveBlue 15s ease-in-out infinite alternate,
+    movePurple 20s ease-in-out infinite alternate;
+
+}
+
+/* Red blob path */
+@keyframes moveRed {
+  0%   { --rx: 10%; --ry: 0%; }
+  50%  { --rx: 40%; --ry: 60%; }
+  100% { --rx: 80%; --ry: 20%; }
+}
+
+/* Blue blob path */
+@keyframes moveBlue {
+  0%   { --bx: 100%; --by: 10%; }
+  50%  { --bx: 60%; --by: 80%; }
+  100% { --bx: 10%; --by: 50%; }
+}
+
+/* Purple blob path */
+@keyframes movePurple {
+  0%   { --px: 50%; --py: 80%; }
+  50%  { --px: 20%; --py: 40%; }
+  100% { --px: 70%; --py: 10%; }
+}
