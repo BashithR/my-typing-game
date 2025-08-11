@@ -1,0 +1,69 @@
+.typing-ctn {
+  position: fixed;
+  top: 25%;
+  left: 25%;
+  padding: 10px 20px;
+  width: 50%;
+  height: 50%;
+  text-align: center;
+  border: 1px solid cyan;
+  border-radius: 4px;
+  position: fixed;
+}
+
+.typing-ctn h1 {
+  position: absolute;
+  top: 10%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80%;
+  font-size: 2rem;
+}
+.typing-ctn p {
+  position: absolute;
+  top: 25%;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 1.2rem;
+}
+
+.start-button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: rgb(195, 0, 255);
+  color: white;
+  border: 1px solid purple;
+  border-radius: 4px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.typing-sentence {
+
+  position: absolute;
+  top: 65%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80%;
+  font-size: 1.2rem;
+  color: #ffffff;
+  text-align: center;
+}
+
+.typing-area {
+  display: block;
+  position: absolute;
+  width: 80%;
+  bottom: 10%;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 1rem;
+  padding: 10px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  resize: none;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
